@@ -1,0 +1,25 @@
+{
+  "channel": "Human Echo",
+  "niche": "Evolutionary psychology (Sprouts-style narrative)",
+  "format": "character-driven narrative explainer, 8-10 min",
+  "video_enabled": true,
+  "voice": "kokoro:af_bella",
+  "root": "D:/Human Echo",
+  "video_length_min": 10,
+  "image_prompt_batch_size": 20,
+  "character_lock": {
+    "canon": "D:/Human Echo/CHARACTER_CANON.md",
+    "poses": "1-8 (canon) + 9 (generated: CHARACTER_POSE_9.md)",
+    "rule": "Never alter the character block; only change pose/expression/prop. Keep consistent across the series."
+  },
+  "first_video": {
+    "slug": "01_why_evolution_made_you_blush",
+    "title": "Why Evolution Made You Blush",
+    "length_min": 8,
+    "assets": ["VISUAL_PROMPTS.md", "VISUAL_TIMELINE.md", "TRANSCRIPT_TIMESTAMPED.txt", "SEO_PACKAGE.md", "THUMBNAIL_PROMPTS.md"]
+  },
+  "publish_gates": ["script_review", "fact_check", "thumbnail"],
+  "source_docs": ["CHARACTER_CANON.md", "CHARACTER_POSE_9.md", "videos/01_why_evolution_made_you_blush/"],
+  "created_by": "channel-pipeline skill bootstrap",
+  "created": "2026-07-10"
+}
