@@ -1,0 +1,698 @@
+[
+  {
+    "start": 0.36,
+    "end": 3.0,
+    "text": "you're in a conversation everything's fine",
+    "timestamp": "0:00"
+  },
+  {
+    "start": 3.45,
+    "end": 13.65,
+    "text": "someone says something a compliment that catches you off guard and accusation that lands to close to home a joke at your expense you're not even sure which one it is but suddenly",
+    "timestamp": "0:03"
+  },
+  {
+    "start": 14.58,
+    "end": 23.43,
+    "text": "your cheeks go read you can feel the heat rising you try to stop it you take a breath you look away you tell yourself to calm down but it's too late",
+    "timestamp": "0:14"
+  },
+  {
+    "start": 23.88,
+    "end": 26.13,
+    "text": "the blood is already rushing to your face",
+    "timestamp": "0:23"
+  },
+  {
+    "start": 27.03,
+    "end": 30.18,
+    "text": "everyone can see it and somehow that makes it worse",
+    "timestamp": "0:27"
+  },
+  {
+    "start": 30.66,
+    "end": 33.0,
+    "text": "now they're all looking at you and you're getting redder",
+    "timestamp": "0:30"
+  },
+  {
+    "start": 33.9,
+    "end": 37.83,
+    "text": "you're blushing and the worst part there was nothing you could do to stop it",
+    "timestamp": "0:33"
+  },
+  {
+    "start": 38.73,
+    "end": 41.91,
+    "text": "here's something strange that most people don't realize",
+    "timestamp": "0:38"
+  },
+  {
+    "start": 42.45,
+    "end": 49.02,
+    "text": "blushing is the only involuntary physical response that requires you to be aware of what other people think of you",
+    "timestamp": "0:42"
+  },
+  {
+    "start": 49.95,
+    "end": 51.27,
+    "text": "a dog can't blush",
+    "timestamp": "0:49"
+  },
+  {
+    "start": 51.75,
+    "end": 53.07,
+    "text": "a cat can't blush",
+    "timestamp": "0:51"
+  },
+  {
+    "start": 53.55,
+    "end": 61.29,
+    "text": "even a chimpanzee our closest living relative sharing ninety eight point eight percent of our dna can't blush the way humans do",
+    "timestamp": "0:53"
+  },
+  {
+    "start": 62.22,
+    "end": 65.22,
+    "text": "now some animals do show facial color changes",
+    "timestamp": "1:02"
+  },
+  {
+    "start": 65.7,
+    "end": 72.0,
+    "text": "chimpanzees and macaques display facial flushing that communicates emotional or physiological states",
+    "timestamp": "1:05"
+  },
+  {
+    "start": 72.54,
+    "end": 76.56,
+    "text": "java sparrows increase the pink ring around their eyes when they pair bond",
+    "timestamp": "1:12"
+  },
+  {
+    "start": 77.04,
+    "end": 81.0,
+    "text": "cichlids fish change their facial coloration during social encounters",
+    "timestamp": "1:17"
+  },
+  {
+    "start": 81.87,
+    "end": 85.86,
+    "text": "but here's the crucial difference what animals do his facial flushing",
+    "timestamp": "1:21"
+  },
+  {
+    "start": 86.28,
+    "end": 88.56,
+    "text": "it's a general physiological response",
+    "timestamp": "1:26"
+  },
+  {
+    "start": 89.01,
+    "end": 97.74,
+    "text": "true emotional blushing that involuntary reddening triggered specifically by self conscious emotions like embarrassment shame and shyness",
+    "timestamp": "1:29"
+  },
+  {
+    "start": 98.22,
+    "end": 99.96,
+    "text": "appears to be uniquely human",
+    "timestamp": "1:38"
+  },
+  {
+    "start": 100.89,
+    "end": 103.92,
+    "text": "and that's what made this such a mystery for charles darwin",
+    "timestamp": "1:40"
+  },
+  {
+    "start": 104.88,
+    "end": 110.88,
+    "text": "and eighteen seventy two charles darwin published the expression of the emotions and man and animals",
+    "timestamp": "1:44"
+  },
+  {
+    "start": 111.48,
+    "end": 115.29,
+    "text": "a book that explored how emotions are expressed across species",
+    "timestamp": "1:51"
+  },
+  {
+    "start": 115.77,
+    "end": 118.11,
+    "text": "and one emotions dumped him more than any other",
+    "timestamp": "1:55"
+  },
+  {
+    "start": 119.04,
+    "end": 124.71,
+    "text": "darwin called blushing and i quote the most peculiar and the most human of all expressions",
+    "timestamp": "1:59"
+  },
+  {
+    "start": 125.25,
+    "end": 127.41,
+    "text": "he dedicated an entire chapter to it",
+    "timestamp": "2:05"
+  },
+  {
+    "start": 128.25,
+    "end": 130.56,
+    "text": "he noticed three critical things about blushing",
+    "timestamp": "2:08"
+  },
+  {
+    "start": 130.98,
+    "end": 136.02,
+    "text": "first it's uniquely human he couldn't find any evidence of true blushing and animals",
+    "timestamp": "2:10"
+  },
+  {
+    "start": 136.59,
+    "end": 143.79,
+    "text": "second it's an eight people born blind blush even though they've never seen a blush in their lives so it's not learned behavior",
+    "timestamp": "2:16"
+  },
+  {
+    "start": 144.39,
+    "end": 153.06,
+    "text": "third it's a cultural universal every human society ever studied has it from victorian england to had one hunter gatherers in tanzania",
+    "timestamp": "2:24"
+  },
+  {
+    "start": 154.05,
+    "end": 159.96,
+    "text": "and here's what really bother darwin from a survival perspective blushing makes no sense at all",
+    "timestamp": "2:34"
+  },
+  {
+    "start": 160.5,
+    "end": 164.82,
+    "text": "it draws attention to you at precisely the moment when you probably don't want attention",
+    "timestamp": "2:40"
+  },
+  {
+    "start": 165.39,
+    "end": 170.52,
+    "text": "evolutionarily speaking it's like a deer that turns bright red when it spots a predator",
+    "timestamp": "2:45"
+  },
+  {
+    "start": 171.42,
+    "end": 177.72,
+    "text": "darwin's own theory that any body part subject to human attention undergoes increased blood flow",
+    "timestamp": "2:51"
+  },
+  {
+    "start": 178.14,
+    "end": 183.75,
+    "text": "is described by modern researchers as and i quote odd and almost certainly wrong",
+    "timestamp": "2:58"
+  },
+  {
+    "start": 184.62,
+    "end": 185.97,
+    "text": "so what's the real answer",
+    "timestamp": "3:04"
+  },
+  {
+    "start": 186.42,
+    "end": 189.93,
+    "text": "why did evolution give us this bizarre uncontrollable trait",
+    "timestamp": "3:06"
+  },
+  {
+    "start": 190.86,
+    "end": 194.16,
+    "text": "modern research gives us to main evolutionary theories",
+    "timestamp": "3:10"
+  },
+  {
+    "start": 194.58,
+    "end": 195.84,
+    "text": "let's start with the first",
+    "timestamp": "3:14"
+  },
+  {
+    "start": 196.68,
+    "end": 202.47,
+    "text": "theory one is called the honest signal theory proposed by psychologist ray crozier and twenty ten",
+    "timestamp": "3:16"
+  },
+  {
+    "start": 203.04,
+    "end": 206.97,
+    "text": "the idea is simple blushing is a social appeasement signal",
+    "timestamp": "3:23"
+  },
+  {
+    "start": 207.87,
+    "end": 215.25,
+    "text": "when you violate a social norm even by accident blushing sends an immediate involuntary message to everyone around you",
+    "timestamp": "3:27"
+  },
+  {
+    "start": 215.79,
+    "end": 216.39,
+    "text": "it says",
+    "timestamp": "3:35"
+  },
+  {
+    "start": 216.87,
+    "end": 222.72,
+    "text": "i know i did something wrong i feel bad about it i'm still part of this group please don't punish me",
+    "timestamp": "3:36"
+  },
+  {
+    "start": 223.56,
+    "end": 231.54,
+    "text": "studies show that people who blush after making a mistake or perceived as more trustworthy and are judged less harshly than those who don't",
+    "timestamp": "3:43"
+  },
+  {
+    "start": 232.11,
+    "end": 235.14,
+    "text": "the blush literally protects you from social punishment",
+    "timestamp": "3:52"
+  },
+  {
+    "start": 236.01,
+    "end": 239.67,
+    "text": "but here's the genius of it blushing is impossible to fake",
+    "timestamp": "3:56"
+  },
+  {
+    "start": 240.18,
+    "end": 245.7,
+    "text": "an actor can simulate a smile a frown a laugh or cry but not a blush",
+    "timestamp": "4:00"
+  },
+  {
+    "start": 246.15,
+    "end": 250.77,
+    "text": "there's no voluntary muscle that controls it no way to produce one on command",
+    "timestamp": "4:06"
+  },
+  {
+    "start": 251.67,
+    "end": 254.04,
+    "text": "and that's what makes it a truly honest signal",
+    "timestamp": "4:11"
+  },
+  {
+    "start": 254.49,
+    "end": 260.61,
+    "text": "because you can't fake it when others see you blush they know instinctively that your embarrassment is real",
+    "timestamp": "4:14"
+  },
+  {
+    "start": 261.12,
+    "end": 263.37,
+    "text": "leon control ability is the whole point",
+    "timestamp": "4:21"
+  },
+  {
+    "start": 264.3,
+    "end": 273.78,
+    "text": "in ancestral human groups were being expelled from the tribe could mean death having a reliable way to signal remorse was a massive survival advantage",
+    "timestamp": "4:24"
+  },
+  {
+    "start": 274.29,
+    "end": 275.61,
+    "text": "the blusher survived",
+    "timestamp": "4:34"
+  },
+  {
+    "start": 276.03,
+    "end": 278.16,
+    "text": "the non blusher got kicked out of the tribe",
+    "timestamp": "4:36"
+  },
+  {
+    "start": 279.03,
+    "end": 281.7,
+    "text": "the second theory comes from more recent research",
+    "timestamp": "4:39"
+  },
+  {
+    "start": 282.21,
+    "end": 292.86,
+    "text": "in twenty twenty two evolutionary scientists landers and nicer published a study in the journal evolutionary human sciences on what they call the shame display theory",
+    "timestamp": "4:42"
+  },
+  {
+    "start": 293.79,
+    "end": 301.05,
+    "text": "according to this theory the entire shame response including blushing evolved to minimize reputation will damage",
+    "timestamp": "4:53"
+  },
+  {
+    "start": 301.56,
+    "end": 307.56,
+    "text": "when other people find out something negative about you your body automatically adopts the display that says",
+    "timestamp": "5:01"
+  },
+  {
+    "start": 308.1,
+    "end": 312.48,
+    "text": "i'm not a threat i know this looks bad i acknowledge the social order",
+    "timestamp": "5:08"
+  },
+  {
+    "start": 313.38,
+    "end": 319.95,
+    "text": "the research jurors found that displaying shame including blushing actually makes observers devalue you last",
+    "timestamp": "5:13"
+  },
+  {
+    "start": 320.43,
+    "end": 322.41,
+    "text": "it's a damage control mechanism",
+    "timestamp": "5:20"
+  },
+  {
+    "start": 322.89,
+    "end": 330.12,
+    "text": "the blush signals that you care about the group's opinion that you're not defiant and that you won't challenge the social hierarchy",
+    "timestamp": "5:22"
+  },
+  {
+    "start": 331.02,
+    "end": 332.73,
+    "text": "think about it in modern terms",
+    "timestamp": "5:31"
+  },
+  {
+    "start": 333.24,
+    "end": 340.8,
+    "text": "if a manager criticizes an employee and the employee blushes looking genuinely embarrassed the manager is likely to soften",
+    "timestamp": "5:33"
+  },
+  {
+    "start": 341.37,
+    "end": 348.75,
+    "text": "if the employee shows no reaction at all no blush no shame the manager may perceive them as defiant and escalate",
+    "timestamp": "5:41"
+  },
+  {
+    "start": 349.65,
+    "end": 353.22,
+    "text": "the shame display work it's because it triggers empathy and the observer",
+    "timestamp": "5:49"
+  },
+  {
+    "start": 353.76,
+    "end": 358.02,
+    "text": "when we see someone blushing we instinctively feel less hostile toward them",
+    "timestamp": "5:53"
+  },
+  {
+    "start": 358.92,
+    "end": 364.59,
+    "text": "so now we understand the why but how does blushing actually work let's look at the physiology",
+    "timestamp": "5:58"
+  },
+  {
+    "start": 365.55,
+    "end": 374.19,
+    "text": "it starts in your brain specifically the a medulla the same almond shaped cluster of neurons that process is fear and threat detection",
+    "timestamp": "6:05"
+  },
+  {
+    "start": 374.79,
+    "end": 380.88,
+    "text": "when you become self aware and a social situation you're a medulla activates your sympathetic nervous system",
+    "timestamp": "6:14"
+  },
+  {
+    "start": 381.78,
+    "end": 384.03,
+    "text": "your adrenal glands release adrenaline",
+    "timestamp": "6:21"
+  },
+  {
+    "start": 384.45,
+    "end": 392.67,
+    "text": "your heart rate increase says you're breathing quickens your body is preparing for a social threat the same way it would prepare for a physical one",
+    "timestamp": "6:24"
+  },
+  {
+    "start": 393.54,
+    "end": 395.28,
+    "text": "but here's where the face is special",
+    "timestamp": "6:33"
+  },
+  {
+    "start": 395.85,
+    "end": 401.76,
+    "text": "a nineteen eighty two study by mallinder and colleagues revealed that facial skin is anatomically unique",
+    "timestamp": "6:35"
+  },
+  {
+    "start": 402.3,
+    "end": 406.53,
+    "text": "it has more capillary loops per square centimeter than any other skin on your body",
+    "timestamp": "6:42"
+  },
+  {
+    "start": 407.07,
+    "end": 413.19,
+    "text": "the blood vessels are wider they sit closer to the surface and there's less tissue fluid to obscure them",
+    "timestamp": "6:47"
+  },
+  {
+    "start": 414.09,
+    "end": 423.09,
+    "text": "these vessels contain something called beta dry oh stirs specialized receptors that when triggered by adrenaline actively relax the vessel walls",
+    "timestamp": "6:54"
+  },
+  {
+    "start": 423.6,
+    "end": 426.12,
+    "text": "this is called activase oh dilation",
+    "timestamp": "7:03"
+  },
+  {
+    "start": 426.66,
+    "end": 431.25,
+    "text": "your body isn't passively blushing it's actively channeling blood to your face",
+    "timestamp": "7:06"
+  },
+  {
+    "start": 432.09,
+    "end": 438.9,
+    "text": "this is also why the blush appears in a specific area the cheeks forehead ears neck and upper chest",
+    "timestamp": "7:12"
+  },
+  {
+    "start": 439.44,
+    "end": 440.76,
+    "text": "that's the blush region",
+    "timestamp": "7:19"
+  },
+  {
+    "start": 441.21,
+    "end": 444.72,
+    "text": "the area where these specialized blood vessels are concentrated",
+    "timestamp": "7:21"
+  },
+  {
+    "start": 445.62,
+    "end": 450.9,
+    "text": "in nineteen ninety seven researcher peter drummond confirmed this through a clever experiment",
+    "timestamp": "7:25"
+  },
+  {
+    "start": 451.44,
+    "end": 455.79,
+    "text": "he gave participants beta blockers drugs that block the beta drano stirs",
+    "timestamp": "7:31"
+  },
+  {
+    "start": 456.21,
+    "end": 458.76,
+    "text": "and indeed their blushing was reduced",
+    "timestamp": "7:36"
+  },
+  {
+    "start": 459.24,
+    "end": 465.54,
+    "text": "but it wasn't eliminated entirely suggesting there are additional vase odi later mechanisms at work too",
+    "timestamp": "7:39"
+  },
+  {
+    "start": 466.44,
+    "end": 469.92,
+    "text": "the body has multiple backup systems for making sure you blush",
+    "timestamp": "7:46"
+  },
+  {
+    "start": 470.4,
+    "end": 472.32,
+    "text": "evolution didn't leave this to chance",
+    "timestamp": "7:50"
+  },
+  {
+    "start": 473.19,
+    "end": 476.04,
+    "text": "there's something ironic about blushing and the modern world",
+    "timestamp": "7:53"
+  },
+  {
+    "start": 476.49,
+    "end": 483.0,
+    "text": "we now communicate mostly through screens text messages social media emails video calls",
+    "timestamp": "7:56"
+  },
+  {
+    "start": 483.54,
+    "end": 488.31,
+    "text": "the rich social signaling that our brains evolved for as being flattened into pixels",
+    "timestamp": "8:03"
+  },
+  {
+    "start": 489.21,
+    "end": 490.89,
+    "text": "and yet blushing persists",
+    "timestamp": "8:09"
+  },
+  {
+    "start": 491.31,
+    "end": 496.44,
+    "text": "it's one of the few genuinely honest signals left in a world of curated online persona as",
+    "timestamp": "8:11"
+  },
+  {
+    "start": 496.95,
+    "end": 503.13,
+    "text": "you can't tweet a blush you can't text a blush you can't photoshop a blush into your instagram profile",
+    "timestamp": "8:16"
+  },
+  {
+    "start": 504.03,
+    "end": 510.42,
+    "text": "when you blush in front of someone you're connecting with them on a level that know digital communication can replicate",
+    "timestamp": "8:24"
+  },
+  {
+    "start": 511.35,
+    "end": 516.27,
+    "text": "on the flipside severe blushing is strongly linked to social anxiety disorder",
+    "timestamp": "8:31"
+  },
+  {
+    "start": 516.81,
+    "end": 522.09,
+    "text": "for people with social phobia even minor social attention can trigger intense blushing",
+    "timestamp": "8:36"
+  },
+  {
+    "start": 522.54,
+    "end": 526.23,
+    "text": "which in turn makes them more anxious creating a vicious cycle",
+    "timestamp": "8:42"
+  },
+  {
+    "start": 527.1,
+    "end": 529.32,
+    "text": "but here's a refrain worth considering",
+    "timestamp": "8:47"
+  },
+  {
+    "start": 529.77,
+    "end": 535.2,
+    "text": "the reason you blush intensely is the same reason you care deeply about what people think of you",
+    "timestamp": "8:49"
+  },
+  {
+    "start": 535.77,
+    "end": 542.25,
+    "text": "and that capacity for social connection that need to belong is exactly what made our species successful",
+    "timestamp": "8:55"
+  },
+  {
+    "start": 543.12,
+    "end": 547.05,
+    "text": "darwin called blushing the most peculiar of all human expressions",
+    "timestamp": "9:03"
+  },
+  {
+    "start": 547.53,
+    "end": 555.27,
+    "text": "he spent years trying to understand it and even he the greatest evolutionary mind of his generation couldn't fully crockett",
+    "timestamp": "9:07"
+  },
+  {
+    "start": 556.14,
+    "end": 558.45,
+    "text": "but maybe it's not that peculiar after all",
+    "timestamp": "9:16"
+  },
+  {
+    "start": 559.38,
+    "end": 562.56,
+    "text": "blushing is a reminder that we evolved to care about each other",
+    "timestamp": "9:19"
+  },
+  {
+    "start": 563.07,
+    "end": 565.59,
+    "text": "that our brains are wired for social connection",
+    "timestamp": "9:23"
+  },
+  {
+    "start": 566.07,
+    "end": 571.71,
+    "text": "that being seen truly seen vulnerabilities and all his part of what makes us human",
+    "timestamp": "9:26"
+  },
+  {
+    "start": 572.64,
+    "end": 578.49,
+    "text": "every time you blush your activating a communication system that's been refined over millions of years",
+    "timestamp": "9:32"
+  },
+  {
+    "start": 579.03,
+    "end": 581.46,
+    "text": "a system that says without a single word",
+    "timestamp": "9:39"
+  },
+  {
+    "start": 581.97,
+    "end": 585.93,
+    "text": "i'm part of this group i care what you think i'm not hiding anything",
+    "timestamp": "9:41"
+  },
+  {
+    "start": 586.83,
+    "end": 589.62,
+    "text": "and you know what that's not a weakness it never was",
+    "timestamp": "9:46"
+  },
+  {
+    "start": 590.55,
+    "end": 594.66,
+    "text": "it's what kept our ancestors alive and it's what keeps us connected today",
+    "timestamp": "9:50"
+  },
+  {
+    "start": 595.62,
+    "end": 604.65,
+    "text": "if you enjoyed this video subscribe to human echo for more deep diving into the evolutionary psychology behind every day human behavior",
+    "timestamp": "9:55"
+  },
+  {
+    "start": 605.56,
+    "end": 611.47,
+    "text": "and let me know in the comments when was the last time you blushed and what caused it i read every comment",
+    "timestamp": "10:05"
+  },
+  {
+    "start": 612.37,
+    "end": 614.74,
+    "text": "thanks for watching see you in the next one",
+    "timestamp": "10:12"
+  }
+]
